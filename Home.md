@@ -1,5 +1,5 @@
 ## Welcome to the GoogleRedirect wiki!
-If you don't have any games you think of then look at our github wiki
+This is where you can find games and more
 
 ## wiki
 - [railway wiki](https://github.com/NRZT555/GoogleRedirect/wiki/railway)
