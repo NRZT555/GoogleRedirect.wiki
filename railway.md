@@ -8,6 +8,6 @@ Manual Link
 
 Railway has confirmed this repository violates Railway's Fair Use policy.
 > [Not Allowed](https://railway.app/legal/fair-use)
-- Mirrors/Userbots
+> - Mirrors/Userbots
 
 Deploy at your own risk.
