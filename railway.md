@@ -1,1 +1,12 @@
-railway
+Manual Link
+
+https://railway.app/new/template?template=https://github.com/[GITHUB USERNAME]/website-aio
+Beware
+
+Railway has confirmed this repository violates Railway's Fair Use policy. See [circumventing deployment restrictions](https://github.com/holy-unblocker/website-aio/wiki/Circumventing-deployment-restrictions) to prevent your deployment on Railway from being immediately flagged.
+
+    [Not Allowed](https://railway.app/legal/fair-use)
+
+        Mirrors/Userbots
+
+Deploy at your own risk.
