@@ -1,4 +1,4 @@
-#Games
+#G#ames
 
 ## game codes, to use just go to googlesearch.cf or another website that you deployed using google redirect and do googlesearch.cf/#[code]
 
