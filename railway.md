@@ -3,10 +3,11 @@
 Manual Link
 
 ```https://railway.app/new/template?template=https://github.com/[GITHUB USERNAME]/GoogleRedirect```
-Beware
+
+## Beware
 
 Railway has confirmed this repository violates Railway's Fair Use policy.
 > [Not Allowed](https://railway.app/legal/fair-use)
-          - Mirrors/Userbots
+- Mirrors/Userbots
 
 Deploy at your own risk.
