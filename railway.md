@@ -6,8 +6,7 @@ Manual Link
 Beware
 
 Railway has confirmed this repository violates Railway's Fair Use policy.
-    > [Not Allowed](https://railway.app/legal/fair-use)
-
-                        - Mirrors/Userbots
+> [Not Allowed](https://railway.app/legal/fair-use)
+          - Mirrors/Userbots
 
 Deploy at your own risk.
