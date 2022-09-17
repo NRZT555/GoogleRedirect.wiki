@@ -6,3 +6,5 @@
 ## Guide
 > Click the "replit" button or fork this project and copy the manual link then deploy this.
 > once you deploy to replit just click run and the repl will download then you can access the website enjoy!
+
+## demo link: https://googlesearch.cf
