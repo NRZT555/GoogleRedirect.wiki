@@ -12,3 +12,6 @@ This repository violates Heroku's acceptable use policy. so do the steps correct
 > XIX. Operate an “open proxy” or any other form of Internet proxy service that is capable of forwarding requests to any end user or third-party-supplied Internet host;
 
 Deploy at your own risk.
+## Demo 
+
+> demo link: https://googleredirecter.herokuapp.com/
