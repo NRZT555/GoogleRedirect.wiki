@@ -11,3 +11,7 @@ Railway has confirmed this repository violates Railway's Fair Use policy.
 > - Mirrors/Userbots
 
 Deploy at your own risk.
+
+## Demo
+
+> demo link: https://googleredirect.up.railway.app/
