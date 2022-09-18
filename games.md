@@ -31,3 +31,7 @@
 - startpage search: aHR0cHM6Ly93d3cuc3RhcnRwYWdlLmNvbS8%3D
 - duckduckgo search: aHR0cHM6Ly9kdWNrZHVja2dvLmNvbS8%3D
 - bing search: aHR0cHM6Ly93d3cuYmluZy5jb20vP3RvSHR0cHM9MSZyZWRpZz1GNTJBNDM1NjIxM0U0Rjc3ODQ3NDZGRkQ2REIzODU5OQ%3D%3D
+- fornite: aHR0cHM6Ly93d3cueGJveC5jb20vZW4tVVMvcGxheS9nYW1lcy9mb3J0bml0ZS9CVDVQMlg5OTlWSDI%3D
+- geforce splitgate: aHR0cHM6Ly9wbGF5LmdlZm9yY2Vub3cuY29tL21hbGwvIy9kZWVwbGluaz9nYW1lLWlkPTM5Njk5ZmI3LTVhMDUtNDFlNi04NmIyLTNjZDZmZDZjNDU5Yw%3D%3D
+- diep.io: aHR0cHM6Ly9kaWVwLmlv
+- 2048: aHR0cHM6Ly93d3cuMjA0OC5vcmcv
