@@ -1,4 +1,4 @@
-<a href="https://heroku.com/deploy?template=https://github.com/NRZT555/GoogleRedirect"><img height="30px" src="https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white"><img></a>
+<a href="https://heroku.com/deploy?template=https://github.com/NRZT555/GoogleRedirect"><img height="30px" src="https://binbashbanana.github.io/deploy-buttons/buttons/remade/heroku.svg"><img></a>
 
 ## Manual Link
 
