@@ -1,4 +1,4 @@
-<a href="https://railway.app/new/template?template=https://github.com/NRZT555/GoogleRedirect"><img height="30px" src="ttps://binbashbanana.github.io/deploy-buttons/buttons/remade/railway.svg?style=for-the-badge&logo=railway&logoColor=white"><img></a>
+<a href="https://railway.app/new/template?template=https://github.com/NRZT555/GoogleRedirect"><img height="30px" src="https://binbashbanana.github.io/deploy-buttons/buttons/remade/railway.svg?style=for-the-badge&logo=railway&logoColor=white"><img></a>
 
 ## Manual Link
 
